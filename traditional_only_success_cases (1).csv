@@ -1,0 +1,25 @@
+﻿sentence,true_label,llm_pred_text,llm_pred_label,bow_pred,tfidf_pred,mlp_pred,bow_correct,tfidf_correct,mlp_correct,llm_correct
+"Finnish flexible packaging manufacturer Suominen Corporation reports net sales of EUR 54.5 mn in the first quarter of 2008 , compared with EUR 54.3 mn a year earlier .",2,neutral,1,2,2,2,True,True,True,False
+"Currently , 95 % of Trainers House 's revenues are attributed to the Finnish market .",1,negative,0,1,1,1,True,True,True,False
+"The reductions will be implemented immediately , beginning in October 2009 .",1,negative,0,1,1,1,True,True,True,False
+"Stockholm-based Nordea Bank ( STO : NDA ) said yesterday it had hired Casper von Koskull to lead its corporate merchant banking and capital markets unit , effective 1 September .",1,positive,2,1,1,1,True,True,True,False
+All depends on financing .,1,negative,0,1,1,1,True,True,True,False
+"That address also happens to house Italian megamart Eataly , meaning that `` Come on , kids , we 're going to the Toy Building ! ''",1,positive,2,1,1,1,True,True,True,False
+"The dividend is payable on February 1 , 2010 to shareholders of record on January 19 , 2010 .",1,positive,2,1,1,1,True,True,True,False
+The company says the measures are no longer needed .,1,positive,2,1,1,1,True,True,True,False
+"Jeder Beta-Tester erh+ñlt kostenlos sechs Monate lang Updates und hat laut eigener Aussage die M+Âglichkeit , die finale Version zu beeinflussen .",1,positive,2,1,1,1,True,True,True,False
+HK Ruokatalo 's target is to know the consumers .,1,positive,2,1,1,1,True,True,True,False
+The machinery now ordered will be placed in a new mill with an annual production capacity of 40 000 m3 of overlaid birch plywood .,1,positive,2,1,1,1,True,True,True,False
+"Tyrv+ñinen is of the opinion that the airline has been repeating this for some time already , however .",1,negative,0,1,1,1,True,True,True,False
+"ADP News - Nov 13 , 2008 - Finnish printed circuit board PCB maker Aspocomp Group Oyj OMX : ACG1V said today that its net loss narrowed to EUR 2 million USD 2.5 m in the first nine months of 2008 from EUR 57",2,negative,0,2,2,2,True,True,True,False
+The new B shares carry the right to dividend and other shareholder rights with effect from today .,1,positive,2,1,1,1,True,True,True,False
+The mill is concentrating on getting the supercalendered line running satisfactorily before restarting its older newsprint line .,1,positive,2,1,1,1,True,True,True,False
+Atria said its offer would give the Swedish company continued ownership and control of its slaughtering and cutting operations .,1,positive,2,1,1,1,True,True,True,False
+"In addition to verification of an identity and digital signatures , new state-approved Mobile ID enables to cast votes in elections as well .",1,positive,2,1,1,1,True,True,True,False
+"With five different game modes , co-op tournaments , 4 player split-screen and multiplayer modes , players can have as much fun as they would if they were actually fishing .",1,positive,2,1,1,1,True,True,True,False
+"The company 's board of directors will propose a dividend of EUR 0.95 per share for 2008 at the annual general meeting , scheduled to be held on March 23 , 2009 .",1,positive,2,1,1,1,True,True,True,False
+It 's not .,1,negative,0,1,1,1,True,True,True,False
+"According to CapMan Plc 's Corporate Governance , the majority of the committees ' members shall be independent of the Company .",1,positive,2,1,1,1,True,True,True,False
+After 1 April 2007 Cencorp will not have any own employees in the territory .,1,negative,0,1,1,1,True,True,True,False
+One of the headboxes will be equipped with a modern consistency control system to ensure cross machine profile of the plasterboard .,1,positive,2,1,1,1,True,True,True,False
+"The development of the technological park , which will specialize in telecommunications and information technologies , is part of the state program for the formation of technoparks for hi-tech sectors in Russia .",1,positive,2,1,1,1,True,True,True,False

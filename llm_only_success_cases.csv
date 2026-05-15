@@ -1,0 +1,31 @@
+﻿sentence,true_label,llm_pred_text,llm_pred_label,bow_pred,tfidf_pred,mlp_pred,bow_correct,tfidf_correct,mlp_correct,llm_correct
+These moderate but significant changes resulted in a significant 24-32 % reduction in the estimated CVD risk .,2,positive,2,1,1,1,False,False,False,True
+"The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",1,neutral,1,2,2,2,False,False,False,True
+"Operating profit was EUR 24.5 mn , up from EUR 23.0 mn .",2,positive,2,0,0,0,False,False,False,True
+"India 's trade with Russia currently stands at four billion dollars , growing 9.6 per cent in fiscal 2007 .",2,positive,2,1,1,1,False,False,False,True
+The company said that sales in the three months to the end of March slid to EUR86 .4 m US$ 113.4 m from EUR91 .2 m last year .,0,negative,0,2,2,2,False,False,False,True
+Both the net sales and operating profit were record high in the company 's history .,2,positive,2,1,1,1,False,False,False,True
+"However , sales volumes in the food industry are expected to remain at relatively good levels in Finland and in Scandinavia , Atria said .",2,positive,2,0,1,0,False,False,False,True
+Finnish waste management and cleaning group Lassila & Tikanoja Oyj ( L&T ) net profit went down to 32.2 mln euro ( $ 47.7 mln ) for 2007 from 35.3 mln euro ( $ 52.3 mln ) for 2006 .,0,negative,0,2,2,2,False,False,False,True
+"Earnings per share ( EPS ) amounted to EUR0 .98 , up from the loss of EUR0 .02 .",2,positive,2,0,0,0,False,False,False,True
+"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",0,negative,0,2,2,2,False,False,False,True
+Cargotec Germany GmbH has been awarded a contract by Stadtverwaltung Mainz for chassis bodies under Open procedure .,2,positive,2,1,1,1,False,False,False,True
+Cash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 .,0,negative,0,2,2,2,False,False,False,True
+"In the building and home improvement trade , net sales totalled EUR 1,173 mn , down from EUR 1,566 mn a year earlier .",0,negative,0,2,2,2,False,False,False,True
+"Citigroup , Inc ( NYSE : C ) has announced that its Global Transaction Services ( GTS ) business has been awarded a new mandate by Finland-based Pohjola Bank Group .",2,positive,2,1,1,1,False,False,False,True
+"Systeemitiimi 's sales and project resources will also be strengthened , director Paul Skogberg said .",2,positive,2,1,1,1,False,False,False,True
+Unit costs for flight operations fell by 6.4 percent .,2,positive,2,0,1,0,False,False,False,True
+"Group EBIT for the first half was EUR13 .6 m US$ 17.8 m , falling short of the EUR22 .5 m it posted for the same period of 2009 .",0,negative,0,2,1,2,False,False,False,True
+"In the third quarter of fiscal 2008 Efore swung to a net loss of EUR 400,000 versus a net profit of EUR 200,000 for the corresponding period of fiscal 2007 .",0,negative,0,2,2,2,False,False,False,True
+Stora is due to release its fourth-quarter and 2009 full-year earnings on Feb. 4 .,1,neutral,1,2,2,2,False,False,False,True
+Ruukki Group calculates that it has lost EUR 4mn in the failed project .,0,negative,0,1,1,1,False,False,False,True
+"Last year , 8.3 million passengers flew the airline , down 4 percent from 2007 .",0,negative,0,1,2,2,False,False,False,True
+"Having a China based operation will not only enable us to fully leverage our resources and expertise in wireless solutions , but also strengthen our capability to offer industry-leading products for our customers in China . ''",2,positive,2,1,1,1,False,False,False,True
+"Acando AB ( ACANB SS ) fell 8.9 percent to 13.35 kronor , the lowest close since Dec. 11 .",0,negative,0,1,1,1,False,False,False,True
+The operating margin of Aker Yards Cruise & Ferries division went down from 8.3 % to 6.4 % in the first quarter of 2007 .,0,negative,0,1,1,2,False,False,False,True
+"ADP News - Apr 22 , 2009 - Finnish business information systems developer Solteq Oyj HEL : STQ1V said today its net loss widened to EUR 189,000 USD 245,000 for the first quarter of 2009 from EUR 10,000 for the same peri",0,negative,0,2,2,2,False,False,False,True
+"In April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",1,neutral,1,0,0,0,False,False,False,True
+"Insurer Axa ( PAR : CS ) slid by 5.35 % to EUR 14.15 , after Citigroup and ING slashed their targets on the stock .",0,negative,0,1,1,1,False,False,False,True
+The net sales of Healthcare Trade business in 2009 were EUR 145.1 million EUR 155.2 million and operating profit EUR 8.9 million EUR 7.9 million .,1,neutral,1,2,2,2,False,False,False,True
+Viking Line manages well with its current ferries .,2,positive,2,1,1,1,False,False,False,True
+"Seven-month sales of Ragutis , which is controlled by the Finnish brewery Olvi , declined by 11.2 percent , to 15.41 million liters , and the company held 9.89 percent of the market .",0,negative,0,2,2,2,False,False,False,True
