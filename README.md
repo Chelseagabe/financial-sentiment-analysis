@@ -1,23 +1,60 @@
-# ECO6130 Financial Sentiment Classification — 补充报告说明
+# ECO6130 Financial Sentiment Classification
 
-## 项目概况
+This project focuses on **financial sentiment classification** using the **Financial PhraseBank** dataset.  
+It compares traditional machine learning methods, large language model predictions, embedding-based classifiers, and fine-tuned transformer models for classifying financial text into **negative**, **neutral**, and **positive** sentiment.
 
-本项目在 `refer/ECO6130 report初版0501/` 的初版报告基础上，根据老师反馈做了以下改进：
+## Project Overview
 
-1. **Embedding 模型** — 用 FinBERT / DistilBERT 提取句向量，接传统分类器 (LR, SVM)
-2. **Transformer 微调** — 用 Optuna 搜索超参后微调 FinBERT 和 DistilBERT
-3. **跨数据集测试** — 在 `sentences_50agree` 子集上测试所有模型的泛化能力
+The project is organized around a progressive comparison pipeline:
 
-所有改进代码在 `untitled.ipynb` 中，分 Phase 0-4 组织。
+1. **Traditional ML baselines**
+   - BOW + Logistic Regression
+   - TF-IDF + Logistic Regression
+   - TF-IDF + MLP
 
-## 最终结果速查
+2. **LLM-based classification**
+   - DeepSeek LLM predictions were used as a reference benchmark
 
-| Model | Test Accuracy | Weighted F1 | Cross-dataset Acc |
-|-------|:---:|:---:|:---:|
-| BOW + LR (baseline) | 88.08% | 87.76% | 65.61% |
+3. **Embedding-based models**
+   - FinBERT embeddings + Logistic Regression / SVM
+   - DistilBERT embeddings + Logistic Regression / SVM
+
+4. **Transformer fine-tuning**
+   - FinBERT fine-tuning
+   - DistilBERT fine-tuning
+   - Hyperparameter tuning with Optuna
+
+5. **Cross-dataset evaluation**
+   - Generalization test on `sentences_50agree`
+
+This design allows the project to compare increasingly stronger representations of financial language, from sparse lexical features to domain-specific transformer models.
+
+## Dataset
+
+The main dataset is:
+
+- **Financial PhraseBank** (`sentences_allagree`)
+
+The task is a 3-class sentiment classification problem:
+
+- negative
+- neutral
+- positive
+
+A cross-dataset generalization test was also conducted on:
+
+- `sentences_50agree`
+
+## Main Results
+
+### Baseline and Advanced Model Performance
+
+| Model | Test Accuracy | Weighted F1 | Cross-dataset Accuracy |
+|------|:-------------:|:-----------:|:----------------------:|
+| BOW + LR | 88.08% | 87.76% | 65.61% |
 | TF-IDF + LR | 82.78% | 81.85% | 62.61% |
 | TF-IDF + MLP | 84.77% | 84.69% | 64.13% |
-| DeepSeek LLM (引用) | 92.04% | — | — |
+| DeepSeek LLM | 92.04% | — | — |
 | FinBERT Emb + LR | 92.94% | 92.91% | 71.55% |
 | FinBERT Emb + SVM | 92.05% | 91.97% | 69.21% |
 | DistilBERT Emb + LR | 91.17% | 91.21% | 70.82% |
@@ -25,21 +62,42 @@
 | **FinBERT Fine-tuned** | **97.79%** | **97.79%** | **76.16%** |
 | DistilBERT Fine-tuned | 96.69% | 96.71% | 75.24% |
 
-## Notebook 结构 → 报告章节对应
+## Key Findings
 
-| Notebook 阶段 | 内容 | 报告中写到哪里 |
-|---|---|---|
-| Phase 0 | 复现 BOW+LR, TF-IDF+LR, TF-IDF+MLP 基线 | 与初版报告一致，无需修改 |
-| Phase 1 | FinBERT/DistilBERT embedding + LR/SVM | 新增 "Embedding-based Models" 小节 |
-| Phase 2 | FinBERT/DistilBERT 微调 (Optuna 超参搜索) | 新增 "Transformer Fine-tuning" 小节 (核心改进) |
-| Phase 3 | 跨数据集 (`sentences_50agree`) 泛化测试 | 新增 "Cross-dataset Evaluation" 小节 |
-| Phase 4 | 汇总对比表 + 可视化图表 | 更新 "Results" 和 "Discussion" 章节 |
+- Traditional ML baselines already achieved strong results, especially **BOW + Logistic Regression**, which performed better than TF-IDF + LR and TF-IDF + MLP.
+- The **DeepSeek LLM** outperformed all three traditional ML baselines in the earlier comparison stage.
+- Using **domain-specific embeddings** significantly improved performance over lexical-feature baselines.
+- **Fine-tuned FinBERT** achieved the best overall result, with **97.79% accuracy**, making it the strongest model in this project.
+- In the cross-dataset setting, all models showed some performance drop, but the fine-tuned transformer models still had the best generalization ability.
+- This suggests a clear progression:
+  **Baseline ML → Embedding-based models → Fine-tuned transformers**.
 
-## 写报告时的要点提示
+## Discussion
 
-1. **核心叙事线**: Baseline (BOW/TF-IDF) → Embedding → Fine-tuning，三个层次逐步提升
-2. **微调是最大亮点**: FinBERT Fine-tuned 达到 97.79% accuracy，远超 DeepSeek LLM 的 92.04%
-3. **跨数据集说明**: 所有模型在 `sentences_50agree` 上准确率下降明显（50% annotator agreement 标签噪声更大），但 Fine-tuned 模型仍保持最佳泛化能力
-4. **类别不平衡**: 数据集 neutral 占 61%，用了 `compute_class_weight("balanced")` 处理；可以用 Macro F1 图说明效果
-5. **Optuna 超参搜索**: 搜了 8 trials，最终 FinBERT best params: `lr=1.95e-5, epochs=5, batch_size=8, max_length=64, warmup_ratio=0.14`
-6. **DeepSeek LLM 结果**: 直接引用初版报告数据 (92.04%)，因为没有 API，没有重跑
+This project shows that model performance improves as the representation of financial language becomes more semantically informed.
+
+- **Traditional ML models** mainly rely on surface-level lexical patterns.
+- **LLMs** are better at understanding implicit semantics, but may sometimes over-interpret borderline neutral statements.
+- **Embedding-based models** offer a strong middle ground by bringing in contextual semantic features while keeping simple downstream classifiers.
+- **Fine-tuned transformer models**, especially FinBERT, perform best because they are both domain-specific and task-adapted.
+
+Another important finding is that the dataset is **class-imbalanced**, with the neutral class accounting for the majority of examples. Class balancing strategies were therefore used during training to reduce bias toward the majority class.
+
+## Notebook Structure
+
+The notebook is organized into several phases:
+
+- **Phase 0**: Reproduce traditional baselines  
+- **Phase 1**: Embedding-based models (FinBERT / DistilBERT + LR/SVM)  
+- **Phase 2**: Transformer fine-tuning with Optuna  
+- **Phase 3**: Cross-dataset evaluation on `sentences_50agree`  
+- **Phase 4**: Result summary tables and visualizations  
+
+## Future Work
+
+Possible future extensions include:
+
+- applying the models to financial news, earnings calls, and company disclosures
+- building a hybrid workflow combining LLM reasoning with classifier-based validation
+- testing robustness on larger and noisier financial sentiment datasets
+- exploring multilingual financial sentiment classification
